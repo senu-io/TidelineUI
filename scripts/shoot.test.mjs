@@ -48,7 +48,7 @@ assert.equal(cli(['nope.html']).status, 2, 'missing file exits 2');
 assert.equal(cli([join(here, 'fixtures/good.html'), '--schemes', 'sepia']).status, 2, 'bad scheme exits 2');
 assert.match(cli(['nope.html', '--schemes', 'both']).stderr, /cannot read nope\.html/, '--schemes both is accepted');
 const bare = (await import('playwright').catch(() => null)) || (await import('playwright-core').catch(() => null));
-if (!bare) assert.equal(cli([join(here, 'fixtures/good.html')], { OXFORDS_PLAYWRIGHT: '/nonexistent' }).status, 3, 'no browser exits 3');
+if (!bare) assert.equal(cli([join(here, 'fixtures/good.html')], { TIDELINE_PLAYWRIGHT: '/nonexistent', OXFORDS_PLAYWRIGHT: '/nonexistent' }).status, 3, 'no browser exits 3');
 console.log('ok: usage errors exit 2' + (bare ? '' : ', no browser exits 3'));
 
 // ---------- the render check on the fixtures ----------
