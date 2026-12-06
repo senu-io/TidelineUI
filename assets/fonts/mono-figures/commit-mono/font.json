@@ -1,0 +1,30 @@
+{
+  "slug": "commit-mono",
+  "name": "Commit Mono",
+  "role": "mono-figures",
+  "path": "mono-figures/commit-mono",
+  "defaultForRole": false,
+  "variable": false,
+  "weights": "400, 700",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "commit-mono-latin-400-italic.woff2",
+    "commit-mono-latin-400-normal.woff2",
+    "commit-mono-latin-700-italic.woff2",
+    "commit-mono-latin-700-normal.woff2"
+  ],
+  "ttfFiles": [
+    "CommitMono-400-Italic.ttf",
+    "CommitMono-400-Regular.ttf",
+    "CommitMono-700-Italic.ttf",
+    "CommitMono-700-Regular.ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Eigil Nikolajsen",
+  "source": "@fontsource/commit-mono",
+  "recommendedFor": "Neutral, anonymous technical monospace for code and measurements"
+}

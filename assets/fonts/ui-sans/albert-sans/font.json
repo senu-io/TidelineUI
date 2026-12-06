@@ -1,0 +1,28 @@
+{
+  "slug": "albert-sans",
+  "name": "Albert Sans",
+  "role": "ui-sans",
+  "path": "ui-sans/albert-sans",
+  "defaultForRole": false,
+  "variable": true,
+  "weights": "100 900",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "albert-sans-latin-ext-wght-italic.woff2",
+    "albert-sans-latin-ext-wght-normal.woff2",
+    "albert-sans-latin-wght-italic.woff2",
+    "albert-sans-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "AlbertSans[wght].ttf",
+    "AlbertSans-Italic[wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Andreas Rasmussen",
+  "source": "@fontsource-variable/albert-sans",
+  "recommendedFor": "Refined geometric sans for clean reading UI chrome and modern utilities"
+}

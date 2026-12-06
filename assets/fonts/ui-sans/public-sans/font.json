@@ -1,0 +1,28 @@
+{
+  "slug": "public-sans",
+  "name": "Public Sans",
+  "role": "ui-sans",
+  "path": "ui-sans/public-sans",
+  "defaultForRole": true,
+  "variable": true,
+  "weights": "100 900",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "public-sans-latin-ext-wght-italic.woff2",
+    "public-sans-latin-ext-wght-normal.woff2",
+    "public-sans-latin-wght-italic.woff2",
+    "public-sans-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "PublicSans[wght].ttf",
+    "PublicSans-Italic[wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "United States Web Design System (USWDS)",
+  "source": "@fontsource-variable/public-sans",
+  "recommendedFor": "Tideline default named UI sans — utilitarian dashboards, admin tools, forms, and dense tables"
+}

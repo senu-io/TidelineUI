@@ -1,0 +1,28 @@
+{
+  "slug": "hanken-grotesk",
+  "name": "Hanken Grotesk",
+  "role": "ui-sans",
+  "path": "ui-sans/hanken-grotesk",
+  "defaultForRole": false,
+  "variable": true,
+  "weights": "100 900",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "hanken-grotesk-latin-ext-wght-italic.woff2",
+    "hanken-grotesk-latin-ext-wght-normal.woff2",
+    "hanken-grotesk-latin-wght-italic.woff2",
+    "hanken-grotesk-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "HankenGrotesk[wght].ttf",
+    "HankenGrotesk-Italic[wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Alfredo Marco Pradil (Hanken Design Co.)",
+  "source": "@fontsource-variable/hanken-grotesk",
+  "recommendedFor": "Friendly geometric-grotesk balance for consumer web apps and marketing body copy"
+}

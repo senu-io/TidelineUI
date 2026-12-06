@@ -1,0 +1,28 @@
+{
+  "slug": "familjen-grotesk",
+  "name": "Familjen Grotesk",
+  "role": "ui-sans",
+  "path": "ui-sans/familjen-grotesk",
+  "defaultForRole": false,
+  "variable": true,
+  "weights": "400 700",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "familjen-grotesk-latin-ext-wght-italic.woff2",
+    "familjen-grotesk-latin-ext-wght-normal.woff2",
+    "familjen-grotesk-latin-wght-italic.woff2",
+    "familjen-grotesk-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "FamiljenGrotesk[wght].ttf",
+    "FamiljenGrotesk-Italic[wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Familjen Grotesk Project Authors",
+  "source": "@fontsource-variable/familjen-grotesk",
+  "recommendedFor": "Understated architectural grotesk for calm, restrained interfaces"
+}

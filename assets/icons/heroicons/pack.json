@@ -1,0 +1,24 @@
+{
+  "id": "heroicons",
+  "name": "Heroicons",
+  "default": false,
+  "version": "2.2.0",
+  "license": "MIT",
+  "copyright": "Tailwind Labs, Inc.",
+  "source": "heroicons",
+  "suffixStyle": "none",
+  "weights": {
+    "24-outline": 324,
+    "24-solid": 324,
+    "20-solid": 324,
+    "16-solid": 316
+  },
+  "totalSvgs": 1288,
+  "recommendedFor": "Compact, crisp UI icon set with dedicated 16px, 20px, and 24px optical sizes",
+  "weightGuide": {
+    "12-14px inline": "16-solid",
+    "15-16px controls": "20-solid",
+    "20-24px nav/headers": "24-outline",
+    "active nav / selected": "24-solid"
+  }
+}

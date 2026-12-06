@@ -1,0 +1,25 @@
+{
+  "slug": "bricolage-grotesque",
+  "name": "Bricolage Grotesque",
+  "role": "display-editorial",
+  "path": "display-editorial/bricolage-grotesque",
+  "defaultForRole": true,
+  "variable": true,
+  "weights": "200 800",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "bricolage-grotesque-latin-ext-wght-normal.woff2",
+    "bricolage-grotesque-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "BricolageGrotesque[opsz,wdth,wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Mathieu Triay",
+  "source": "@fontsource-variable/bricolage-grotesque",
+  "recommendedFor": "Expressive display grotesk for landing page and marketing headlines"
+}

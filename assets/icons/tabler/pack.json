@@ -1,0 +1,20 @@
+{
+  "id": "tabler",
+  "name": "Tabler Icons",
+  "default": false,
+  "version": "3.55.0",
+  "license": "MIT",
+  "copyright": "Paweł Kuna (Tabler Icons)",
+  "source": "@tabler/icons",
+  "suffixStyle": "none",
+  "weights": {
+    "outline": 5525,
+    "filled": 1373
+  },
+  "totalSvgs": 6898,
+  "recommendedFor": "Large domain-comprehensive icon set (warehousing, finance, engineering, medical, maps)",
+  "weightGuide": {
+    "default UI": "outline",
+    "active nav / selected": "filled"
+  }
+}

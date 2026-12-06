@@ -1,0 +1,26 @@
+{
+  "id": "phosphor",
+  "name": "Phosphor Icons",
+  "default": true,
+  "version": "2.1.1",
+  "license": "MIT",
+  "copyright": "Phosphor Icons",
+  "source": "@phosphor-icons/core",
+  "suffixStyle": "phosphor",
+  "weights": {
+    "regular": 1512,
+    "bold": 1512,
+    "light": 1512,
+    "fill": 1512,
+    "thin": 1512,
+    "duotone": 1512
+  },
+  "totalSvgs": 9072,
+  "recommendedFor": "Tideline default web & product UI — 6 weights so icon stroke matches adjacent text weight",
+  "weightGuide": {
+    "12-13px labels": "bold",
+    "14-16px body/controls": "regular",
+    "20px+ display": "light",
+    "active nav / selected": "fill"
+  }
+}

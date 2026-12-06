@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Run full unit test suite
+        run: npm test
+
+      - name: Run CLI smoke checks
+        run: |
+          node scripts/tideline.mjs info
+          node scripts/tideline.mjs tokens --mode both --scales --format css > /dev/null
+          node scripts/tideline.mjs assets list > /dev/null
+
+  browser-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install Playwright outside repository
+        run: |
+          mkdir -p /tmp/pw
+          npm --prefix /tmp/pw install playwright
+          /tmp/pw/node_modules/.bin/playwright install chromium
+
+      - name: Run live Chromium shoot and audit tests
+        env:
+          TIDELINE_PLAYWRIGHT: /tmp/pw/node_modules/playwright
+        run: node --test scripts/shoot.test.mjs scripts/audit.test.mjs

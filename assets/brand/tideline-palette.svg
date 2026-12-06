@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 84" width="720" height="84" role="img" aria-label="Tideline default palette swatches: Page Light #FFFFFF, Page Dark #0A0A0A, Lead #326E6E, Support #CE7D36, Pop #C5CFCB">
+  <defs>
+    <clipPath id="bar">
+      <rect x="1" y="1" width="718" height="82" rx="10" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bar)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+    <!-- Page Light -->
+    <rect x="1" y="1" width="144" height="82" fill="#FFFFFF" />
+    <text x="16" y="36" fill="#111111" font-size="13" font-weight="600">Page Light</text>
+    <text x="16" y="58" fill="#525252" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#FFFFFF</text>
+
+    <!-- Page Dark -->
+    <rect x="145" y="1" width="144" height="82" fill="#0A0A0A" />
+    <text x="160" y="36" fill="#F5F5F5" font-size="13" font-weight="600">Page Dark</text>
+    <text x="160" y="58" fill="#C5C5C5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#0A0A0A</text>
+
+    <!-- Lead -->
+    <rect x="289" y="1" width="144" height="82" fill="#326E6E" />
+    <text x="304" y="36" fill="#FFFFFF" font-size="13" font-weight="600">Lead</text>
+    <text x="304" y="58" fill="#E6EFEF" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#326E6E</text>
+
+    <!-- Support -->
+    <rect x="433" y="1" width="144" height="82" fill="#CE7D36" />
+    <text x="448" y="36" fill="#111111" font-size="13" font-weight="600">Support</text>
+    <text x="448" y="58" fill="#26180B" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#CE7D36</text>
+
+    <!-- Pop -->
+    <rect x="577" y="1" width="142" height="82" fill="#C5CFCB" />
+    <text x="592" y="36" fill="#111111" font-size="13" font-weight="600">Pop</text>
+    <text x="592" y="58" fill="#2E3532" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">#C5CFCB</text>
+  </g>
+  <rect x="1" y="1" width="718" height="82" rx="10" fill="none" stroke="#D4D4D4" stroke-width="1" />
+</svg>

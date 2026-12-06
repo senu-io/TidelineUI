@@ -1,0 +1,50 @@
+{
+  "name": "tideline-ui",
+  "displayName": "Tideline UI",
+  "version": "1.0.0",
+  "license": "MIT",
+  "frameworkAgnostic": true,
+  "entrypoint": "SKILL.md",
+  "cli": "scripts/tideline.mjs",
+  "defaults": {
+    "palette": "Tideline",
+    "fontBundle": "tideline-system",
+    "namedFontBundle": "tideline-app",
+    "iconPack": "phosphor"
+  },
+  "manifests": {
+    "palettes": "scripts/palettes.json",
+    "fonts": "assets/fonts/manifest.json",
+    "icons": "assets/icons/manifest.json"
+  },
+  "assets": {
+    "brand": [
+      "assets/brand/tideline-mark.svg",
+      "assets/brand/tideline-palette.svg"
+    ],
+    "templates": [
+      "assets/templates/DESIGN.template.md"
+    ]
+  },
+  "modules": [
+    { "id": "workflow", "path": "modules/00-antigravity-workflow.md", "when": "Initializing or running Tideline UI from resources/ in Google Antigravity" },
+    { "id": "colour", "path": "modules/01-colour-and-tokens.md", "when": "Every build — Tideline default palette, optional palettes, --brand, token formats" },
+    { "id": "typography", "path": "modules/02-typography-and-fonts.md", "when": "Selecting or installing bundled OFL font families & pairings" },
+    { "id": "icons", "path": "modules/03-icons-and-assets.md", "when": "Searching or installing bundled MIT icon packs & notices" },
+    { "id": "app-ui", "path": "modules/04-app-ui.md", "when": "Dashboards, admin panels, tables, charts, settings" },
+    { "id": "landing", "path": "modules/05-landing.md", "when": "Landing pages and marketing sites" },
+    { "id": "mobile", "path": "modules/06-mobile.md", "when": "Native iOS / Android mobile screens" },
+    { "id": "states-forms-copy", "path": "modules/07-states-forms-copy.md", "when": "Forms, validation, empty/loading/error states, UX copy" },
+    { "id": "motion", "path": "modules/08-motion.md", "when": "Transitions, feedback timing, reduced motion" },
+    { "id": "slop-floor", "path": "modules/09-slop-floor.md", "when": "Banned defaults and plain replacements" },
+    { "id": "redesign", "path": "modules/10-redesign.md", "when": "Redesigning an existing screen with Keep-list verification" },
+    { "id": "review-audit", "path": "modules/11-review-and-audit.md", "when": "Reviewing or auditing a finished screen or live URL" },
+    { "id": "component-patterns", "path": "modules/12-component-patterns.md", "when": "Building Tideline's core UI primitives (sidebar, KPI strip, buttons, forms, tables, chips, modals, states)" }
+  ],
+  "upstreamCredit": {
+    "name": "Oxfords",
+    "author": "Arham Hafeez",
+    "license": "MIT",
+    "repository": "https://github.com/arhamhi/oxfords"
+  }
+}

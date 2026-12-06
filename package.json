@@ -1,0 +1,18 @@
+{
+  "name": "tideline-ui",
+  "version": "1.0.0",
+  "description": "Portable, framework-agnostic UI design system, asset kit, and verification engine for Google Antigravity, powered by Oxfords.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/senu-io/TidelineUI.git"
+  },
+  "scripts": {
+    "test": "node --test scripts/lib/colour.test.mjs scripts/palette.test.mjs scripts/check.test.mjs scripts/keep.test.mjs scripts/shoot.test.mjs scripts/audit.test.mjs scripts/tideline.test.mjs",
+    "info": "node scripts/tideline.mjs info"
+  }
+}

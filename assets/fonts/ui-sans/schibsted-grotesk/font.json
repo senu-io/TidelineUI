@@ -1,0 +1,28 @@
+{
+  "slug": "schibsted-grotesk",
+  "name": "Schibsted Grotesk",
+  "role": "ui-sans",
+  "path": "ui-sans/schibsted-grotesk",
+  "defaultForRole": false,
+  "variable": true,
+  "weights": "400 900",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "schibsted-grotesk-latin-ext-wght-italic.woff2",
+    "schibsted-grotesk-latin-ext-wght-normal.woff2",
+    "schibsted-grotesk-latin-wght-italic.woff2",
+    "schibsted-grotesk-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "SchibstedGrotesk[wght].ttf",
+    "SchibstedGrotesk-Italic[wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Schibsted ASA",
+  "source": "@fontsource-variable/schibsted-grotesk",
+  "recommendedFor": "Crisp Nordic neo-grotesk for data-heavy product interfaces and telemetry"
+}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 88" width="88" height="88" role="img" aria-label="Tideline UI mark">
+  <rect x="2" y="2" width="84" height="84" rx="16" fill="#111111" stroke="#2A2A2A" stroke-width="2" />
+  <rect x="18" y="24" width="38" height="8" rx="4" fill="#C5CFCB" />
+  <rect x="62" y="24" width="8" height="8" rx="4" fill="#CE7D36" />
+  <rect x="18" y="40" width="52" height="8" rx="4" fill="#326E6E" />
+  <rect x="18" y="56" width="34" height="8" rx="4" fill="#326E6E" />
+</svg>

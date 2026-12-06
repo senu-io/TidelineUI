@@ -1,0 +1,25 @@
+{
+  "slug": "martian-mono",
+  "name": "Martian Mono",
+  "role": "mono-figures",
+  "path": "mono-figures/martian-mono",
+  "defaultForRole": false,
+  "variable": true,
+  "weights": "100 800",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "martian-mono-latin-ext-wght-normal.woff2",
+    "martian-mono-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "MartianMono[wdth,wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Evil Martians",
+  "source": "@fontsource-variable/martian-mono",
+  "recommendedFor": "High-density tabular monospace for financial tables, telemetry, and engineering tools"
+}

@@ -1,0 +1,76 @@
+{
+  "about": "Tideline UI Oxfords-compliant bundled icon packs. All packs are MIT-licensed raw SVGs for framework-agnostic use.",
+  "defaultPack": "phosphor",
+  "packs": [
+    {
+      "id": "phosphor",
+      "name": "Phosphor Icons",
+      "default": true,
+      "version": "2.1.1",
+      "license": "MIT",
+      "copyright": "Phosphor Icons",
+      "source": "@phosphor-icons/core",
+      "suffixStyle": "phosphor",
+      "weights": {
+        "regular": 1512,
+        "bold": 1512,
+        "light": 1512,
+        "fill": 1512,
+        "thin": 1512,
+        "duotone": 1512
+      },
+      "totalSvgs": 9072,
+      "recommendedFor": "Tideline default web & product UI — 6 weights so icon stroke matches adjacent text weight",
+      "weightGuide": {
+        "12-13px labels": "bold",
+        "14-16px body/controls": "regular",
+        "20px+ display": "light",
+        "active nav / selected": "fill"
+      }
+    },
+    {
+      "id": "heroicons",
+      "name": "Heroicons",
+      "default": false,
+      "version": "2.2.0",
+      "license": "MIT",
+      "copyright": "Tailwind Labs, Inc.",
+      "source": "heroicons",
+      "suffixStyle": "none",
+      "weights": {
+        "24-outline": 324,
+        "24-solid": 324,
+        "20-solid": 324,
+        "16-solid": 316
+      },
+      "totalSvgs": 1288,
+      "recommendedFor": "Compact, crisp UI icon set with dedicated 16px, 20px, and 24px optical sizes",
+      "weightGuide": {
+        "12-14px inline": "16-solid",
+        "15-16px controls": "20-solid",
+        "20-24px nav/headers": "24-outline",
+        "active nav / selected": "24-solid"
+      }
+    },
+    {
+      "id": "tabler",
+      "name": "Tabler Icons",
+      "default": false,
+      "version": "3.55.0",
+      "license": "MIT",
+      "copyright": "Paweł Kuna (Tabler Icons)",
+      "source": "@tabler/icons",
+      "suffixStyle": "none",
+      "weights": {
+        "outline": 5525,
+        "filled": 1373
+      },
+      "totalSvgs": 6898,
+      "recommendedFor": "Large domain-comprehensive icon set (warehousing, finance, engineering, medical, maps)",
+      "weightGuide": {
+        "default UI": "outline",
+        "active nav / selected": "filled"
+      }
+    }
+  ]
+}

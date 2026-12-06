@@ -1,0 +1,28 @@
+{
+  "slug": "fragment-mono",
+  "name": "Fragment Mono",
+  "role": "mono-figures",
+  "path": "mono-figures/fragment-mono",
+  "defaultForRole": false,
+  "variable": false,
+  "weights": "400",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "fragment-mono-latin-400-italic.woff2",
+    "fragment-mono-latin-400-normal.woff2",
+    "fragment-mono-latin-ext-400-italic.woff2",
+    "fragment-mono-latin-ext-400-normal.woff2"
+  ],
+  "ttfFiles": [
+    "FragmentMono-Regular.ttf",
+    "FragmentMono-Italic.ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "Wei Huang",
+  "source": "@fontsource/fragment-mono",
+  "recommendedFor": "Helvetica-derived crisp monospace for figures, timestamps, and editorial metadata"
+}

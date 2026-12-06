@@ -1,0 +1,28 @@
+{
+  "slug": "literata",
+  "name": "Literata",
+  "role": "display-editorial",
+  "path": "display-editorial/literata",
+  "defaultForRole": false,
+  "variable": true,
+  "weights": "200 900",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "literata-latin-ext-wght-italic.woff2",
+    "literata-latin-ext-wght-normal.woff2",
+    "literata-latin-wght-italic.woff2",
+    "literata-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "Literata[opsz,wght].ttf",
+    "Literata-Italic[opsz,wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "TypeTogether",
+  "source": "@fontsource-variable/literata",
+  "recommendedFor": "Screen-first reading serif for longform documentation, books, and articles"
+}

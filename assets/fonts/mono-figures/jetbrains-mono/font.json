@@ -1,0 +1,28 @@
+{
+  "slug": "jetbrains-mono",
+  "name": "JetBrains Mono",
+  "role": "mono-figures",
+  "path": "mono-figures/jetbrains-mono",
+  "defaultForRole": true,
+  "variable": true,
+  "weights": "100 800",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "jetbrains-mono-latin-ext-wght-italic.woff2",
+    "jetbrains-mono-latin-ext-wght-normal.woff2",
+    "jetbrains-mono-latin-wght-italic.woff2",
+    "jetbrains-mono-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "JetBrainsMono[wght].ttf",
+    "JetBrainsMono-Italic[wght].ttf"
+  ],
+  "version": "5.3.0",
+  "license": "SIL OFL 1.1",
+  "copyright": "JetBrains s.r.o.",
+  "source": "@fontsource-variable/jetbrains-mono",
+  "recommendedFor": "Tideline default mono — crisp 0/O and 1/I distinction for SKUs, barcodes, prices, metrics, and code"
+}

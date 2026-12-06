@@ -1,0 +1,432 @@
+{
+  "about": "Tideline UI Oxfords-compliant bundled font library. All families are SIL OFL 1.1 and vetted against the Oxfords slop-floor ban list.",
+  "defaultBundle": "tideline-system",
+  "roles": {
+    "ui-sans": "App UI & body copy (prefer system font stack unless a named face is justified)",
+    "display-editorial": "Marketing headlines, editorial titles, and longform reading",
+    "mono-figures": "Tabular figures, SKUs, barcodes, prices, timestamps, and code"
+  },
+  "bundles": [
+    {
+      "id": "tideline-system",
+      "name": "Tideline System (Default Fast)",
+      "description": "Zero-latency system UI sans + JetBrains Mono for figures, SKUs, and code",
+      "default": true,
+      "uiSans": "system",
+      "display": null,
+      "mono": "jetbrains-mono",
+      "families": [
+        "jetbrains-mono"
+      ]
+    },
+    {
+      "id": "tideline-app",
+      "name": "Tideline App (Signature Named)",
+      "description": "Public Sans for utilitarian UI + JetBrains Mono for tabular figures and code",
+      "uiSans": "public-sans",
+      "display": null,
+      "mono": "jetbrains-mono",
+      "families": [
+        "public-sans",
+        "jetbrains-mono"
+      ]
+    },
+    {
+      "id": "tideline-data",
+      "name": "Tideline Data & Telemetry",
+      "description": "Schibsted Grotesk for crisp UI labels + Martian Mono for dense tabular figures",
+      "uiSans": "schibsted-grotesk",
+      "display": null,
+      "mono": "martian-mono",
+      "families": [
+        "schibsted-grotesk",
+        "martian-mono"
+      ]
+    },
+    {
+      "id": "tideline-nordic",
+      "name": "Tideline Nordic Calm",
+      "description": "Familjen Grotesk for understated product UI + Commit Mono for neutral code/data",
+      "uiSans": "familjen-grotesk",
+      "display": null,
+      "mono": "commit-mono",
+      "families": [
+        "familjen-grotesk",
+        "commit-mono"
+      ]
+    },
+    {
+      "id": "tideline-editorial",
+      "name": "Tideline Editorial",
+      "description": "Source Serif 4 for headings + Public Sans for UI/body + Fragment Mono for figures",
+      "uiSans": "public-sans",
+      "display": "source-serif-4",
+      "mono": "fragment-mono",
+      "families": [
+        "source-serif-4",
+        "public-sans",
+        "fragment-mono"
+      ]
+    },
+    {
+      "id": "tideline-marketing",
+      "name": "Tideline Marketing & Launch",
+      "description": "Bricolage Grotesque for display headlines + Hanken Grotesk for body + Fragment Mono for specs",
+      "uiSans": "hanken-grotesk",
+      "display": "bricolage-grotesque",
+      "mono": "fragment-mono",
+      "families": [
+        "bricolage-grotesque",
+        "hanken-grotesk",
+        "fragment-mono"
+      ]
+    },
+    {
+      "id": "tideline-reading",
+      "name": "Tideline Longform & Docs",
+      "description": "Literata for longform reading + Albert Sans for UI chrome + Commit Mono for code",
+      "uiSans": "albert-sans",
+      "display": "literata",
+      "mono": "commit-mono",
+      "families": [
+        "literata",
+        "albert-sans",
+        "commit-mono"
+      ]
+    }
+  ],
+  "families": [
+    {
+      "slug": "public-sans",
+      "name": "Public Sans",
+      "role": "ui-sans",
+      "path": "ui-sans/public-sans",
+      "defaultForRole": true,
+      "variable": true,
+      "weights": "100 900",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "public-sans-latin-ext-wght-italic.woff2",
+        "public-sans-latin-ext-wght-normal.woff2",
+        "public-sans-latin-wght-italic.woff2",
+        "public-sans-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "PublicSans[wght].ttf",
+        "PublicSans-Italic[wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "United States Web Design System (USWDS)",
+      "source": "@fontsource-variable/public-sans",
+      "recommendedFor": "Tideline default named UI sans — utilitarian dashboards, admin tools, forms, and dense tables"
+    },
+    {
+      "slug": "schibsted-grotesk",
+      "name": "Schibsted Grotesk",
+      "role": "ui-sans",
+      "path": "ui-sans/schibsted-grotesk",
+      "defaultForRole": false,
+      "variable": true,
+      "weights": "400 900",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "schibsted-grotesk-latin-ext-wght-italic.woff2",
+        "schibsted-grotesk-latin-ext-wght-normal.woff2",
+        "schibsted-grotesk-latin-wght-italic.woff2",
+        "schibsted-grotesk-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "SchibstedGrotesk[wght].ttf",
+        "SchibstedGrotesk-Italic[wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Schibsted ASA",
+      "source": "@fontsource-variable/schibsted-grotesk",
+      "recommendedFor": "Crisp Nordic neo-grotesk for data-heavy product interfaces and telemetry"
+    },
+    {
+      "slug": "hanken-grotesk",
+      "name": "Hanken Grotesk",
+      "role": "ui-sans",
+      "path": "ui-sans/hanken-grotesk",
+      "defaultForRole": false,
+      "variable": true,
+      "weights": "100 900",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "hanken-grotesk-latin-ext-wght-italic.woff2",
+        "hanken-grotesk-latin-ext-wght-normal.woff2",
+        "hanken-grotesk-latin-wght-italic.woff2",
+        "hanken-grotesk-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "HankenGrotesk[wght].ttf",
+        "HankenGrotesk-Italic[wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Alfredo Marco Pradil (Hanken Design Co.)",
+      "source": "@fontsource-variable/hanken-grotesk",
+      "recommendedFor": "Friendly geometric-grotesk balance for consumer web apps and marketing body copy"
+    },
+    {
+      "slug": "albert-sans",
+      "name": "Albert Sans",
+      "role": "ui-sans",
+      "path": "ui-sans/albert-sans",
+      "defaultForRole": false,
+      "variable": true,
+      "weights": "100 900",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "albert-sans-latin-ext-wght-italic.woff2",
+        "albert-sans-latin-ext-wght-normal.woff2",
+        "albert-sans-latin-wght-italic.woff2",
+        "albert-sans-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "AlbertSans[wght].ttf",
+        "AlbertSans-Italic[wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Andreas Rasmussen",
+      "source": "@fontsource-variable/albert-sans",
+      "recommendedFor": "Refined geometric sans for clean reading UI chrome and modern utilities"
+    },
+    {
+      "slug": "familjen-grotesk",
+      "name": "Familjen Grotesk",
+      "role": "ui-sans",
+      "path": "ui-sans/familjen-grotesk",
+      "defaultForRole": false,
+      "variable": true,
+      "weights": "400 700",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "familjen-grotesk-latin-ext-wght-italic.woff2",
+        "familjen-grotesk-latin-ext-wght-normal.woff2",
+        "familjen-grotesk-latin-wght-italic.woff2",
+        "familjen-grotesk-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "FamiljenGrotesk[wght].ttf",
+        "FamiljenGrotesk-Italic[wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Familjen Grotesk Project Authors",
+      "source": "@fontsource-variable/familjen-grotesk",
+      "recommendedFor": "Understated architectural grotesk for calm, restrained interfaces"
+    },
+    {
+      "slug": "bricolage-grotesque",
+      "name": "Bricolage Grotesque",
+      "role": "display-editorial",
+      "path": "display-editorial/bricolage-grotesque",
+      "defaultForRole": true,
+      "variable": true,
+      "weights": "200 800",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "bricolage-grotesque-latin-ext-wght-normal.woff2",
+        "bricolage-grotesque-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "BricolageGrotesque[opsz,wdth,wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Mathieu Triay",
+      "source": "@fontsource-variable/bricolage-grotesque",
+      "recommendedFor": "Expressive display grotesk for landing page and marketing headlines"
+    },
+    {
+      "slug": "source-serif-4",
+      "name": "Source Serif 4",
+      "role": "display-editorial",
+      "path": "display-editorial/source-serif-4",
+      "defaultForRole": false,
+      "variable": true,
+      "weights": "200 900",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "source-serif-4-latin-ext-wght-italic.woff2",
+        "source-serif-4-latin-ext-wght-normal.woff2",
+        "source-serif-4-latin-wght-italic.woff2",
+        "source-serif-4-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "SourceSerif4[opsz,wght].ttf",
+        "SourceSerif4-Italic[opsz,wght].ttf"
+      ],
+      "version": "5.3.1",
+      "license": "SIL OFL 1.1",
+      "copyright": "Adobe Systems Incorporated",
+      "source": "@fontsource-variable/source-serif-4",
+      "recommendedFor": "Authoritative editorial serif for content products, essays, and editorial headlines"
+    },
+    {
+      "slug": "literata",
+      "name": "Literata",
+      "role": "display-editorial",
+      "path": "display-editorial/literata",
+      "defaultForRole": false,
+      "variable": true,
+      "weights": "200 900",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "literata-latin-ext-wght-italic.woff2",
+        "literata-latin-ext-wght-normal.woff2",
+        "literata-latin-wght-italic.woff2",
+        "literata-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "Literata[opsz,wght].ttf",
+        "Literata-Italic[opsz,wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "TypeTogether",
+      "source": "@fontsource-variable/literata",
+      "recommendedFor": "Screen-first reading serif for longform documentation, books, and articles"
+    },
+    {
+      "slug": "jetbrains-mono",
+      "name": "JetBrains Mono",
+      "role": "mono-figures",
+      "path": "mono-figures/jetbrains-mono",
+      "defaultForRole": true,
+      "variable": true,
+      "weights": "100 800",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "jetbrains-mono-latin-ext-wght-italic.woff2",
+        "jetbrains-mono-latin-ext-wght-normal.woff2",
+        "jetbrains-mono-latin-wght-italic.woff2",
+        "jetbrains-mono-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "JetBrainsMono[wght].ttf",
+        "JetBrainsMono-Italic[wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "JetBrains s.r.o.",
+      "source": "@fontsource-variable/jetbrains-mono",
+      "recommendedFor": "Tideline default mono — crisp 0/O and 1/I distinction for SKUs, barcodes, prices, metrics, and code"
+    },
+    {
+      "slug": "martian-mono",
+      "name": "Martian Mono",
+      "role": "mono-figures",
+      "path": "mono-figures/martian-mono",
+      "defaultForRole": false,
+      "variable": true,
+      "weights": "100 800",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "martian-mono-latin-ext-wght-normal.woff2",
+        "martian-mono-latin-wght-normal.woff2"
+      ],
+      "ttfFiles": [
+        "MartianMono[wdth,wght].ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Evil Martians",
+      "source": "@fontsource-variable/martian-mono",
+      "recommendedFor": "High-density tabular monospace for financial tables, telemetry, and engineering tools"
+    },
+    {
+      "slug": "commit-mono",
+      "name": "Commit Mono",
+      "role": "mono-figures",
+      "path": "mono-figures/commit-mono",
+      "defaultForRole": false,
+      "variable": false,
+      "weights": "400, 700",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "commit-mono-latin-400-italic.woff2",
+        "commit-mono-latin-400-normal.woff2",
+        "commit-mono-latin-700-italic.woff2",
+        "commit-mono-latin-700-normal.woff2"
+      ],
+      "ttfFiles": [
+        "CommitMono-400-Italic.ttf",
+        "CommitMono-400-Regular.ttf",
+        "CommitMono-700-Italic.ttf",
+        "CommitMono-700-Regular.ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Eigil Nikolajsen",
+      "source": "@fontsource/commit-mono",
+      "recommendedFor": "Neutral, anonymous technical monospace for code and measurements"
+    },
+    {
+      "slug": "fragment-mono",
+      "name": "Fragment Mono",
+      "role": "mono-figures",
+      "path": "mono-figures/fragment-mono",
+      "defaultForRole": false,
+      "variable": false,
+      "weights": "400",
+      "formats": [
+        "woff2",
+        "ttf"
+      ],
+      "woff2Files": [
+        "fragment-mono-latin-400-italic.woff2",
+        "fragment-mono-latin-400-normal.woff2",
+        "fragment-mono-latin-ext-400-italic.woff2",
+        "fragment-mono-latin-ext-400-normal.woff2"
+      ],
+      "ttfFiles": [
+        "FragmentMono-Regular.ttf",
+        "FragmentMono-Italic.ttf"
+      ],
+      "version": "5.3.0",
+      "license": "SIL OFL 1.1",
+      "copyright": "Wei Huang",
+      "source": "@fontsource/fragment-mono",
+      "recommendedFor": "Helvetica-derived crisp monospace for figures, timestamps, and editorial metadata"
+    }
+  ]
+}

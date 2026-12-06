@@ -1,0 +1,28 @@
+{
+  "slug": "source-serif-4",
+  "name": "Source Serif 4",
+  "role": "display-editorial",
+  "path": "display-editorial/source-serif-4",
+  "defaultForRole": false,
+  "variable": true,
+  "weights": "200 900",
+  "formats": [
+    "woff2",
+    "ttf"
+  ],
+  "woff2Files": [
+    "source-serif-4-latin-ext-wght-italic.woff2",
+    "source-serif-4-latin-ext-wght-normal.woff2",
+    "source-serif-4-latin-wght-italic.woff2",
+    "source-serif-4-latin-wght-normal.woff2"
+  ],
+  "ttfFiles": [
+    "SourceSerif4[opsz,wght].ttf",
+    "SourceSerif4-Italic[opsz,wght].ttf"
+  ],
+  "version": "5.3.1",
+  "license": "SIL OFL 1.1",
+  "copyright": "Adobe Systems Incorporated",
+  "source": "@fontsource-variable/source-serif-4",
+  "recommendedFor": "Authoritative editorial serif for content products, essays, and editorial headlines"
+}
