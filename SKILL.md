@@ -29,7 +29,8 @@ Pick the command from the user's request and read its module first (progressive 
 
 | Command | When | Do This | Read First |
 |---|---|---|---|
-| `init` | Starting UI setup on a project | Generate tokens, install chosen fonts/icons, write `THIRD_PARTY_NOTICES.md` & `DESIGN.md` | `modules/00-antigravity-workflow.md` |
+| `init` | Starting UI setup on a project | Run the interactive Palette -> Fonts -> Icons -> Preview selection protocol (when no `DESIGN.md` exists), then generate tokens, assets, notices, and `DESIGN.md` | `modules/00-antigravity-workflow.md` |
+| `preview` | Visually comparing palettes, fonts, and icons | Generate a self-contained HTML specimen with live 26-palette & Light/Dark switcher | `modules/00-antigravity-workflow.md` |
 | `build` | Building a new screen, page, or component | Work the Build order, read your surface module, run checks, fill the Done gate | Surface table below |
 | `redesign` | Refreshing an existing screen | Write the Keep list first, work the Build order, verify with `keep` | `modules/10-redesign.md` |
 | `review` | "Review this", pre-ship check | Look pass first, then measure. Report `symptom -> fix -> why` | `modules/11-review-and-audit.md` |
@@ -76,6 +77,7 @@ node <TD>/scripts/tideline.mjs assets install-fonts <bundle|slugs> --to <dir> [-
 node <TD>/scripts/tideline.mjs assets install-icons <pack> --weights regular,fill --icons a,b,c --to <dir>
 node <TD>/scripts/tideline.mjs assets notices --fonts <spec> --icons <pack> --to <file>
 node <TD>/scripts/tideline.mjs init --product "<Name>" [--palette Tideline] [--fonts tideline-app] [--icons phosphor] --to DESIGN.md
+node <TD>/scripts/tideline.mjs preview [Palette] [--fonts tideline-app] [--icons phosphor] [--product "<Name>"] [--out tideline-preview.html]
 node <TD>/scripts/tideline.mjs check <src-dir-or-file>
 node <TD>/scripts/tideline.mjs shoot <url-or-html> [--schemes light,dark] [--widths 390,1440]
 node <TD>/scripts/tideline.mjs keep <old.html> <new.html> [--keep keep.txt]
@@ -91,7 +93,7 @@ node <TD>/scripts/tideline.mjs audit <url-or-html> [--out dir]
 3. **Content first.** Write real, uneven labels, names, and numbers before laying out boxes.
 4. **Let data pick the component.** Fixed set -> chip. Column numbers -> right-aligned `tabular-nums`. Time series -> timeline or roll-up chart. Inactive items -> stay in place, greyed.
 5. **Layout on edges.** Left-align labels, right-align numbers, lock elements to grid edges separated by space or a single `1px` hairline.
-6. **Colour.** Generate tokens with `tideline.mjs tokens` (default: **Tideline**). Never type colour values by hand. Neutrals cover 75–85% of product UI (60%+ landing); controls stay neutral; errors/destructive actions always use `--danger`.
+6. **Colour.** If the project has no `DESIGN.md` or explicit palette yet, run the Interactive Selection Protocol in `modules/00-antigravity-workflow.md` (presenting all 26 palettes with context-aware picks, then font & icon recommendations, plus `tideline.mjs preview`). Generate tokens with `tideline.mjs tokens` (default: **Tideline**). Never type colour values by hand. Neutrals cover 75–85% of product UI (60%+ landing); controls stay neutral; errors/destructive actions always use `--danger`.
 7. **Hierarchy.** Size -> position -> weight -> colour. Text has three solid levels: `--text`, `--text-2`, `--text-3`.
 8. **Disclosure.** Primary action visible with a verb+object label; secondary actions in a menu; rare ones in a popover.
 9. **Container.** Inline first -> popover (simple) -> modal + confirm (complex same-page) -> new page (large/permanent) -> bottom sheet (mobile picker).

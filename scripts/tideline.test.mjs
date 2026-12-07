@@ -8,6 +8,8 @@ import { execFileSync } from 'node:child_process';
 import { run as runTokens } from './tokens.mjs';
 import { run as runAssets } from './assets.mjs';
 import { run as runInit } from './init.mjs';
+import { run as runPreview } from './preview.mjs';
+import { check } from './check.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 
@@ -142,7 +144,39 @@ test('init.mjs supports --brand, quotes multi-word palettes, and check.mjs scans
   }
 
   const info = execFileSync(process.execPath, [join(HERE, 'tideline.mjs'), 'info'], { encoding: 'utf8' });
-  assert.match(info, /Tideline UI v1\.0\.0/);
+  assert.match(info, /Tideline UI v1\.1\.0/);
   assert.match(info, /12 SIL OFL 1\.1 families/);
   assert.match(info, /3 MIT packs/);
+});
+
+test('preview.mjs generates self-contained Oxfords-compliant HTML across palettes, fonts, and icons', () => {
+  const tmp = mkdtempSync(join(tmpdir(), 'tideline-preview-'));
+  try {
+    const out1 = join(tmp, 'default.html');
+    const res1 = runPreview(['--fonts', 'tideline-app', '--icons', 'phosphor', '--product', 'Penelope Ops', '--out', out1]);
+    assert.ok(existsSync(out1));
+    assert.match(res1.out, /palette: Tideline/);
+    const html1 = readFileSync(out1, 'utf8');
+    assert.match(html1, /data:font\/woff2;base64,/);
+    assert.match(html1, /<svg\b[^>]*width="16" height="16"/);
+    assert.match(html1, /"name":"Tideline"/);
+    assert.match(html1, /"name":"Harbour"/);
+    assert.match(html1, /"name":"Mono"/);
+
+    // Generated specimen must pass check.mjs with 0 FAILs
+    const findings = check(html1);
+    const fails = findings.filter(f => f.level === 'fail');
+    assert.deepEqual(fails, [], `preview HTML must have 0 check.mjs FAILs, got: ${JSON.stringify(fails)}`);
+
+    // Works with Harbour + tabler, heroicons, and custom --brand
+    const res2 = runPreview(['Harbour', '--fonts', 'tideline-data', '--icons', 'tabler', '--stdout']);
+    assert.match(res2.out, /Harbour/);
+    assert.match(res2.out, /Tabler Icons/);
+
+    const res3 = runPreview(['--brand', '#1E4D5C', '--icons', 'heroicons', '--stdout']);
+    assert.match(res3.out, /#1E4D5C/i);
+    assert.match(res3.out, /Heroicons/);
+  } finally {
+    rmSync(tmp, { recursive: true, force: true });
+  }
 });

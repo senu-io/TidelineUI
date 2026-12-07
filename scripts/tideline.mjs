@@ -26,6 +26,7 @@ const MAP = {
   tokens: 'tokens.mjs',
   assets: 'assets.mjs',
   init: 'init.mjs',
+  preview: 'preview.mjs',
   check: 'check.mjs',
   shoot: 'shoot.mjs',
   keep: 'keep.mjs',
@@ -43,6 +44,7 @@ Commands:
   tokens    Generate colour & scale tokens (default: Tideline; formats: css, json, tailwind, flutter, scss)
   assets    List/search/install bundled fonts & icons, and generate THIRD_PARTY_NOTICES.md
   init      Scaffold a project DESIGN.md
+  preview   Generate a self-contained HTML specimen with live 26-palette & Light/Dark switcher
   check     Static slop & token check over source files
   shoot     Render & measure page in Playwright (390/1440, light/dark)
   keep      Verify redesign preserves original links, labels, fields, and Keep list
@@ -55,7 +57,7 @@ function printInfo() {
   const palettes = JSON.parse(readFileSync(join(HERE, 'palettes.json'), 'utf8'));
   const totalIcons = icons.packs.reduce((s, p) => s + p.totalSvgs, 0);
   const lines = [
-    'Tideline UI v1.0.0 (integrating Oxfords v2.1.0, MIT)',
+    'Tideline UI v1.1.0 (integrating Oxfords v2.1.0, MIT)',
     `Root:            ${ROOT}`,
     `Default palette: ${palettes.default ?? 'Tideline'} (#326E6E / #CE7D36 / #C5CFCB) + ${palettes.palettes.length - 1} optional palettes`,
     `Font library:    ${fonts.families.length} SIL OFL 1.1 families across ${fonts.bundles.length} curated bundles (default: ${fonts.defaultBundle})`,

@@ -1,6 +1,6 @@
 {
   "name": "tideline-ui",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Portable, framework-agnostic UI design system, asset kit, and verification engine for Google Antigravity, powered by Oxfords.",
   "type": "module",
   "license": "MIT",

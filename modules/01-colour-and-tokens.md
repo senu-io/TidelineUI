@@ -40,4 +40,7 @@ node scripts/tideline.mjs tokens --brand "#1E4D5C" --mode both --scales
 
 # Check WCAG contrast between any two colours:
 node scripts/tideline.mjs tokens contrast "#111111" "#C5CFCB"
+
+# Visually compare all 26 palettes live in light and dark mode:
+node scripts/tideline.mjs preview --fonts tideline-app --icons phosphor --out tideline-preview.html
 ```

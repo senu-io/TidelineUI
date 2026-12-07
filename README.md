@@ -8,7 +8,7 @@
   Portable, framework-agnostic UI design system, asset kit, and verification engine for Google Antigravity.<br>
   <a href="https://github.com/senu-io/TidelineUI/actions/workflows/ci.yml"><img src="https://github.com/senu-io/TidelineUI/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-326E6E?style=flat-square" alt="MIT License"></a>
-  <img src="https://img.shields.io/badge/version-v1.0.0-111111?style=flat-square" alt="Version v1.0.0">
+  <img src="https://img.shields.io/badge/version-v1.1.0-111111?style=flat-square" alt="Version v1.1.0">
   <img src="https://img.shields.io/badge/node-%3E%3D22-326E6E?style=flat-square" alt="Node 22 or newer">
   <img src="https://img.shields.io/badge/dependencies-0-075431?style=flat-square" alt="Zero runtime dependencies">
 </p>
@@ -39,6 +39,8 @@ All 25 additional curated palettes from Oxfords and custom brand derivation (`--
 - **Framework-Agnostic Token Engine (`scripts/tokens.mjs`):** Generates contrast-verified light and dark tokens in CSS custom properties, Tailwind v4 `@theme`, JSON, Flutter/Dart, and SCSS, with optional 4px spacing, radius, type, and motion scales.
 - **12 Oxfords-Compliant Font Families (`assets/fonts/`):** SIL OFL 1.1 families grouped into `ui-sans`, `display-editorial`, and `mono-figures`, with 7 curated pairings, local `woff2` + `font.css` for web, and variable `ttf` for native, mobile, and desktop targets.
 - **3 Oxfords-Compliant Icon Packs (`assets/icons/`):** 17,258 MIT-licensed raw SVGs across Phosphor, Heroicons, and Tabler, searchable and selectively installable so target repositories stay lean.
+- **Interactive Specimen Previewer (`scripts/preview.mjs`):** Generates a single self-contained, offline HTML specimen page with a live 26-palette switcher, Light/Dark toggle, embedded bundled fonts and SVGs, token swatches, and interactive Tideline components.
+- **Interactive Antigravity Setup Protocol (`modules/00-antigravity-workflow.md`):** On new projects without a `DESIGN.md`, Antigravity presents all 26 curated palettes with context-aware picks, recommends tailored font pairings and icon packs for the project domain, and previews the combination live before bootstrapping.
 - **Project Scaffolder and Notice Generator (`scripts/init.mjs`, `scripts/assets.mjs`):** Generates a project `DESIGN.md` and a minimal `THIRD_PARTY_NOTICES.md` covering only the fonts and icon packs actually copied into that project.
 - **Static and Visual Verification (`scripts/check.mjs`, `shoot.mjs`, `keep.mjs`, `audit.mjs`):** Zero-dependency source slop checker, Playwright contrast/layout/focus renderer (390px and 1440px, light and dark), redesign Keep-list verifier, and 0-100 visual slop auditor.
 
@@ -102,6 +104,9 @@ node resources/Tideline_UI/scripts/tideline.mjs assets search-icons chart --pack
 node resources/Tideline_UI/scripts/tideline.mjs assets install-fonts tideline-app --to public/assets/fonts --format web
 node resources/Tideline_UI/scripts/tideline.mjs assets install-icons phosphor --weights regular,fill --icons house,warning --to public/assets/icons
 node resources/Tideline_UI/scripts/tideline.mjs assets notices --fonts tideline-app --icons phosphor --to THIRD_PARTY_NOTICES.md
+
+# Generate a live, self-contained HTML specimen with 26-palette and Light/Dark switcher
+node resources/Tideline_UI/scripts/tideline.mjs preview Tideline --fonts tideline-app --icons phosphor --product "My App" --out tideline-preview.html
 
 # Scaffold project DESIGN.md
 node resources/Tideline_UI/scripts/tideline.mjs init --product "My App" --palette Tideline --fonts tideline-app --icons phosphor --to DESIGN.md
